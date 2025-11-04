@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delish Restaurant</title>
+  <style>
+    /* ---------- BASIC ---------- */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fff8f6;
+      color: #333;
+    }
+
+    h1, h2, h3, h4 {
+      margin: 10px 0;
+    }
+
+    /* ---------- HEADER ---------- */
+    header {
+      background-color: #ff6f61;
+      color: white;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    /* ---------- NAVIGATION ---------- */
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover {
+      background-color: #ff6f61;
+      transition: 0.3s;
+    }
+
+    /* ---------- BANNER ---------- */
+    .banner {
+      background-image: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092');
+      background-size: cover;
+      background-position: center;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.5em;
+      font-weight: bold;
+      text-shadow: 2px 2px 10px #000;
+    }
+
+    /* ---------- MENU SECTION ---------- */
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    section h2 {
+      color: #ff6f61;
+      margin-bottom: 20px;
+    }
+    .menu-items {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+    .item {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 220px;
+      transition: transform 0.3s;
+    }
+    .item:hover {
+      transform: scale(1.05);
+    }
+    .item img {
+      width: 100%;
+      border-radius: 10px 10px 0 0;
+    }
+    .item h4 {
+      margin: 10px 0 5px 0;
+      color: #333;
+    }
+    .item p {
+      color: #ff6f61;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    /* ---------- SOCIAL MEDIA ---------- */
+    .social {
+      padding: 40px 20px;
+      background-color: #ff6f61;
+      color: white;
+    }
+    .social a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-size: 20px;
+    }
+    .social a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background-color: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ---------- HEADER ---------- -->
+  <header>
+    <h1>🍴 Delish Restaurant</h1>
+    <p>Where Taste Meets Perfection</p>
+  </header>
+
+  <!-- ---------- NAVIGATION ---------- -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+    <a href="#social">Follow Us</a>
+  </nav>
+
+  <!-- ---------- BANNER ---------- -->
+  <div class="banner" id="home">
+    Welcome to Our Restaurant
+  </div>
+
+  <!-- ---------- MENU SECTION ---------- -->
+  <section id="menu">
+    <h2>Our Popular Dishes</h2>
+    <div class="menu-items">
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1601050690597-1ee9a3c2b14f" alt="Pizza">
+        <h4>Cheese Pizza</h4>
+        <p>₹299</p>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1565958011705-44e211f76628" alt="Burger">
+        <h4>Classic Burger</h4>
+        <p>₹199</p>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1571091655789-7f5d25b39d85" alt="Pasta">
+        <h4>Italian Pasta</h4>
+        <p>₹249</p>
+      </div>
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1553621042-f6e147245754" alt="Dessert">
+        <h4>Chocolate Cake</h4>
+        <p>₹149</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- SOCIAL MEDIA ---------- -->
+  <div class="social" id="social">
+    <h2>Follow Us on Social Media</h2>
+    <a href="#">🌐 Facebook</a>
+    <a href="#">📸 Instagram</a>
+    <a href="#">🐦 Twitter</a>
+  </div>
+
+  <!-- ---------- FOOTER ---------- -->
+  <footer>
+    <p>&copy; 2025 Delish Restaurant | Designed with ❤️ by Team Delish</p>
+  </footer>
+
+</body>
+</html>
